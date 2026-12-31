@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b22">
+  <meta name="description" content="Discover the George & Dragon Dubai — a British pub-inspired destination for food, drinks, live sport and good company. Explore the menu and send a reservation enquiry.">
+  <title>George & Dragon Dubai | A Proper British Pub Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">GOOD FOOD · GREAT COMPANY · THE SPIRIT OF A BRITISH PUB</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="George and Dragon home">
+      <span class="brand-mark">G<span>&</span>D</span>
+      <span class="brand-name">GEORGE <i>&</i> DRAGON<small>DUBAI · EST. 1987*</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#story">Our story</a><a href="#menu">Food & drink</a><a href="#experience">The experience</a><a href="#visit">Find us</a>
+      <a class="nav-cta" href="#reservations">Book a table <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">A LITTLE PIECE OF BRITAIN IN DUBAI</p>
+        <h1>Good times.<br><em>Properly</em> poured.</h1>
+        <p class="hero-copy">Pull up a chair, settle in and enjoy the easy-going spirit of a classic British pub.</p>
+        <div class="hero-actions"><a class="button button-gold" href="#reservations">Reserve your table <span>↗</span></a><a class="text-link light-link" href="#menu">Explore the menu ↓</a></div>
+      </div>
+      <div class="hero-caption"><span>THE GEORGE & DRAGON</span><span>DUBAI, UAE</span></div>
+    </section>
+
+    <section class="intro section" id="story">
+      <div class="intro-label"><span class="rule"></span><span>WELCOME IN</span></div>
+      <div class="intro-copy"><p class="eyebrow">YOUR LOCAL, AWAY FROM HOME</p><h2>Some places just<br>feel like <em>your place.</em></h2></div>
+      <div class="intro-detail"><p>Good conversation, familiar favourites and an atmosphere that makes you want to stay for one more. That’s the feeling we’re here for.</p><a class="underlined-link" href="#visit">Come and find us <span>↗</span></a></div>
+    </section>
+
+    <section class="feature-grid" id="menu">
+      <div class="feature-image food-image"><span class="image-tag">01 / FOOD</span></div>
+      <div class="feature-copy dark-panel"><p class="eyebrow gold">PUB CLASSICS & FAVOURITES</p><h2>Made for<br>the <em>table.</em></h2><p>From comforting pub classics to something a little different, discover a menu made for sharing good moments.</p><a class="button button-outline" href="#reservations">Ask about the menu <span>↗</span></a></div>
+      <div class="feature-copy cream-panel"><p class="eyebrow">RAISE A GLASS</p><h2>Your kind<br>of <em>pour.</em></h2><p>Whether it’s a relaxed catch-up or a big night out, there’s always a reason to get together.</p><a class="underlined-link" href="#reservations">Plan your visit <span>↗</span></a></div>
+      <div class="feature-image drinks-image"><span class="image-tag">02 / DRINKS</span></div>
+    </section>
+
+    <section class="experience section" id="experience">
+      <div class="experience-heading"><p class="eyebrow gold">MORE THAN A PUB</p><h2>Make a day<br>of <em>it.</em></h2><p>Catch up, cheer on your team or bring everyone together. There’s room for all kinds of good times.</p></div>
+      <div class="experience-cards">
+        <article class="experience-card sport-card"><div><span class="card-number">01</span><h3>Game on.</h3><p>Make match day a shared occasion. Contact the team to check upcoming fixtures and screenings.</p></div><a href="#reservations" aria-label="Ask about live sport">↗</a></article>
+        <article class="experience-card friends-card"><div><span class="card-number">02</span><h3>Bring your people.</h3><p>Planning a get-together? Ask us about arrangements for groups and private occasions.</p></div><a href="#reservations" aria-label="Enquire about group bookings">↗</a></article>
+      </div>
+    </section>
+
+    <section class="quote-band"><span class="quote-mark">“</span><p>THE BEST STORIES<br>START AROUND A TABLE.</p><span class="quote-rule"></span></section>
+
+    <section class="reservation section" id="reservations">
+      <div class="reservation-heading"><p class="eyebrow gold">YOUR TABLE IS WAITING</p><h2>Let’s make<br><em>some plans.</em></h2><p>Send us your details and our team can follow up to confirm availability. Your request is an enquiry, not a confirmed reservation.</p></div>
+      <form id="booking-form" class="booking-form">
+        <div class="field"><label for="name">Your name *</label><input id="name" name="name" autocomplete="name" required placeholder="Full name"></div>
+        <div class="field"><label for="phone">Mobile number *</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="+971 …"></div>
+        <div class="field"><label for="date">Preferred date *</label><input id="date" name="date" type="date" required></div>
+        <div class="field"><label for="time">Preferred time *</label><select id="time" name="time" required><option value="">Choose a time</option><option>12:00 PM</option><option>1:00 PM</option><option>2:00 PM</option><option>3:00 PM</option><option>4:00 PM</option><option>5:00 PM</option><option>6:00 PM</option><option>7:00 PM</option><option>8:00 PM</option><option>9:00 PM</option><option>10:00 PM</option><option>11:00 PM</option></select></div>
+        <div class="field"><label for="guests">Number of guests *</label><select id="guests" name="guests" required><option value="">Select guests</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8+</option></select></div>
+        <div class="field"><label for="occasion">Occasion (optional)</label><input id="occasion" name="occasion" placeholder="Birthday, catch-up…"></div>
+        <div class="field field-wide"><label for="message">Anything we should know? (optional)</label><textarea id="message" name="message" rows="3" placeholder="Special requests or details"></textarea></div>
+        <button class="button button-gold submit-button" type="submit">Send reservation enquiry <span>↗</span></button>
+        <p class="form-note">This demo opens WhatsApp with your enquiry details. No booking is confirmed until the venue replies.</p>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="visit section" id="visit">
+      <div><p class="eyebrow">COME ON OVER</p><h2>Find your<br><em>way here.</em></h2><p class="visit-copy">George & Dragon · Grand Ambassador Hotel<br>Bur Dubai, Dubai, United Arab Emirates</p><a class="button button-outline" href="https://www.google.com/maps/search/?api=1&query=George+%26+Dragon+Grand+Ambassador+Hotel+Bur+Dubai" target="_blank" rel="noopener">Get directions <span>↗</span></a></div>
+      <div class="visit-image"><span>GOOD COMPANY<br>IS JUST A VISIT AWAY.</span></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="footer-brand" href="#home">GEORGE <i>&</i> DRAGON</a><p>A proper pub spirit in the heart of Dubai.</p><div class="footer-links"><a href="#story">Our story</a><a href="#menu">Food & drink</a><a href="#reservations">Reservations</a><a href="#visit">Find us</a></div><small>*Heritage and business details shown in this concept should be confirmed by venue management before launch. © <span id="year"></span> George & Dragon Dubai · Concept website</small></footer>
+</body>
+</html>
